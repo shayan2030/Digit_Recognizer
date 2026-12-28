@@ -1,2 +1,2 @@
 # Digit_Recognizer
-Learning.
+Learning Deep learning . 
